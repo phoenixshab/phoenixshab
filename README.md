@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./banner.svg" alt="Shabeena Abdulla — Supply Chain, Data Analytics & AI" width="100%"/>
+  <img src="./banner.svg" alt="Phoenixshab — Data Expert" width="100%"/>
 </p>
 
-## Hi there 👋 I'm Shabeena
+## Hi there 👋 I'm Phoenixshab, Data Expert
 
 **I turn supply chain data into decisions.** I combine hands-on supply chain, inventory and logistics experience across the GCC with analytics and AI, so planning teams can see what's happening and act faster.
 

@@ -129,8 +129,8 @@
 
   <!-- text -->
   <g class="font">
-    <text x="60" y="92" class="hi">Hi, I'm Shabeena Abdulla</text>
-    <text x="62" y="132" class="sub">Supply Chain  ✦  Data Analytics  ✦  AI</text>
+    <text x="60" y="92" class="hi">Hi, I'm Phoenixshab</text>
+    <text x="62" y="132" class="sub">Data Expert  ✦  Supply Chain  ✦  Analytics  ✦  AI</text>
     <g transform="translate(62 160)">
       <g class="chip" style="animation-delay:1.3s"><rect width="62" height="30" rx="15"/><text x="31" y="20" text-anchor="middle">Excel</text></g>
       <g class="chip" style="animation-delay:1.45s"><rect x="72" width="90" height="30" rx="15"/><text x="117" y="20" text-anchor="middle">Power BI</text></g>
